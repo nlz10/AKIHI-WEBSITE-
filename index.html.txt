@@ -1,0 +1,278 @@
+"<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKIHI Bubble Tea</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                <li><a href="#menu" onclick="showSection('menu')">Menu</a></li>
+              <li><a href="#locations" onclick="showSection('locations')">Locations</a></li>
+                <li><a href="#contact" onclick="showSection('contact')">Contact</a></li> 
+              <li><a href="#faq" onclick="showSection('faq')">FAQ</a></li>
+              
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="content-section">
+            <h1>Welcome to AKIHI Bubble Tea</h1>
+            <div class="slideshow-container">
+
+                <div class="mySlides">
+                    <img src="https://tb-static.uber.com/prod/image-proc/processed_images/148e4e531e53c67030d5fcde54a23d0f/3ac2b39ad528f8c8c5dc77c59abb683d.jpeg" style="width:100%">
+                    <div class="text">Delicious Bubble Tea</div>
+                </div>
+
+                <div class="mySlides">
+                    <img src="https://www.allrecipes.com/thmb/yTIE1LCr6-_OcP8H97k6bujQgx4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/214947-perfect-summer-fruit-salad-ddmfs-ingredients-3x4-0578-d45a985d0dc943d298b588e8be609ea0.jpg" style="width:100%">
+                    <div class="text">Fresh Ingredients</div>
+                </div>
+
+                <div class="mySlides">
+                    <img src="https://images.squarespace-cdn.com/content/v1/5b99334db10598cd95f5c241/1706898765291-20FLVOXGUVODGXC9P2B0/akihi%2Bstore.jpg?format=1500w" style="width:100%">
+                    <div class="text">Special Offers</div>
+                </div>
+
+                <!-- Next and previous buttons -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <br>
+        <div class="store-summary">
+        <p>Akihi Bubble Tea is more than just a beverage. The store symbolizes cultural diversity and culinary excellence. Every drink is handcrafted and shares a story. The word <strong>Akihi</strong> derives from the Hawaiian language describing forgetfulness after being given direction.  Whether you’ve tried bubble tea before or it's your first time, Akihi Bubble Tea will blow your expectations out of the water.</p>
+        <p><em>Founded on the principles of quality, creativity, and cultural appreciation, Akihi Bubble Tea invites customers to indulge in a fusion of flavor and culture with every sip of their drinks and bite of their snacks.<em></p>
+    </div>
+</section>
+
+        <!-- Menu Page -->
+        <section id="menu" class="content-section" style="display: none;">
+            <h1>Our Menu</h1>
+
+            <div class="menu-category">
+                <h2>Popular</h2>
+                <ul>
+                    <li>Brown Sugar Brulee - $7.50<br><small>Creme Brulee on top with brown sugar milk or milk tea, come with boba.</small></li>
+                    <li>Crispy Chicken - $8.95</li>
+                    <li>Taro Milk Tea - $5.75<br><small>Made with Special Taro non-dairy powder and fresh whole milk. (NO BOBA INCLUDED)</small></li>
+                    <li>Bubble Milk Tea - $5.75<br><small>Made with Ceylon Black Tea with non-dairy creamer and Lactaid Milk (Boba Included)</small></li>
+                    <li>Thai Tea - $4.95<br><small>Made with Thai tea and Whole Milk. (NO BOBA INCLUDED)</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>Limited Time Sell</h2>
+                <ul>
+                    <li>Matcha Ice Cream - $5.50<br><small>The cone made with Wheat and soy.</small></li>
+                    <li>My Crush - $7.99<br><small>(🌟 NEW）Strawberry shortcake in a cup. Fresh strawberry smoothie blended with vanilla ice cream and whole milk, topped with salt cheese and whip cream.</small></li>
+                    <li>Brown Sugar Brulee - $7.50<br><small>Creme Brulee on top with brown sugar milk or milk tea, come with boba.</small></li>
+                    <li>Black Knight - $7.49<br><small>Fresh grapes blended with jasmine green tea. Comes with grape jelly.</small></li>
+                    <li>Super Bowl - $11.25<br><small>You can pick your tea base with snacks on top! (2 in 1)</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>Waffle</h2>
+                <ul>
+                    <li>Double Chocolate Waffle - $8.00<br><small>Inside come with chocolate chips!!!! Double Chocolate!!!</small></li>
+                    <li>Original Egg Waffle - $7.00</li>
+                    <li>Caramel Marshmallow Waffle - $10.50<br><small>(🌟New Item) Caramel and Marshmallow on top of the soft ice cream!!!!</small></li>
+                    <li>Boba Waffle - $8.00<br><small>(🌟New Item） We add boba inside the waffle!!!</small></li>
+                    <li>Oreo Delux Waffle - $10.50<br><small>(🌟 New Item) Egg Waffle with Soft Ice cream and Oreo!</small></li>
+                </ul>
+            </div>
+
+<div class="menu-category">
+     <h2>Snacks</h2>
+                <ul>
+                    <li>Takoyaki - $7.95</li>
+                    <li>Crispy Chicken - $8.95</li>
+                    <li>Taiwanese Sausage - $2.75</li>
+                    <li>Waffle Fries - $6.49<br><small>（🍃Vegan）Crunchy waffle fries with a special seasoning powder on top from Taiwan.</small></li>
+                    <li>Tater Tots - $4.49<br><small>(🍃Vegan）（🌟New Item） Small fried cylinders formed from shredded potatoes.</small></li>
+                </ul>
+</div>
+
+            <div class="menu-category">
+                <h2>Ice Cream</h2>
+                <ul>
+                    <li>Milk Tea Ice Cream With Boba (ICE CREAM CUP) - $7.49</li>
+                    <li>Vanilla Ice Cream (ICE CREAM CUP) - $6.00</li>
+                    <li>Oreo Ice Cream (Ice Cream Cup) - $6.75<br><small>Vanilla ice cream with Oreo on top</small></li>
+                    <li>Brown Sugar Ice Cream - $7.50<br><small>Brown Sugar With Vanilla Ice Cream and Boba</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>First Time Here</h2>
+                <ul>
+                    <li>Thai Tea - $4.95<br><small>Made with Thai tea and Whole Milk. (NO BOBA INCLUDED)</small></li>
+                    <li>Jasmine Milk Tea - $4.95<br><small>Made with Jasmine Green Tea and non-dairy creamer. (NO BOBA INCLUDED)</small></li>
+                    <li>Bubble Milk Tea - $5.75<br><small>Made with Ceylon Black Tea with non-dairy creamer and Lactaid Milk (Boba Included)</small></li>
+                    <li>Sticky Rice Milk Tea - $6.49<br><small>Made with Ceylon Black Tea with non-dairy creamer and Lactaid Milk (Come with sticky rice, NO BOBA INCLUDED)</small></li>
+                    <li>Taro Milk Tea - $5.75<br><small>Made with Special Taro non-dairy powder and fresh whole milk. (NO BOBA INCLUDED)</small></li>
+                    <li>Ice Cream Milk Tea - $7.49<br><small>Made with Ceylon Black Tea with non-dairy creamer and Lactaid Milk (Come with boba and Vanilla Ice Cream)</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>I Know This Place</h2>
+                <ul>
+                    <li>Cruel Summer - $7.49<br><small>ALREADY MISSING SUMMER!!! Let this fruity drink take you back to summer~(Come with fresh grapefruit pomelo and popping boba)</small></li>
+                    <li>Peppermint Jasmine Milk Tea - $5.49<br><small>Made with Jasmine Green Tea with non-dairy creamer and peppermint syrup. (NO BOBA INCLUDED)</small></li>
+                    <li>Soda Water - $4.95<br><small>Made with sparkling water with special flavors (lychee, mango, strawberry, Yakult) (NO BOBA INCLUDED)</small></li>
+                    <li>Fruit Party - $7.49<br><small>Made with Jasmine Green Tea with passionfruit flavor and fresh fruits (pineapple, strawberry, orange, lemon). (NO BOBA INCLUDED)</small></li>
+                    <li>Potted Milk Tea - $6.49<br><small>Made with Ceylon Black Tea with non-dairy creamer and Lactaid Milk, Cheese and Oreo Powder on top (Boba Included)</small></li>
+                    <li>Salted Cheese Jasmine Tea - $4.95<br><small>Made with Jasmine Green Tea and special cream cheese taste sweet and little salty . (NO BOBA INCLUDED)</small></li>
+                    <li>Pinky - $5.49<br><small>Made with Fruit Tea, coconut milk and strawberry. (NO BOBA INCLUDED)</small></li>
+                    <li>Rose Milk Tea - $5.75<br><small>Made with Special Rose non-dairy powder and fresh whole milk. (NO BOBA INCLUDED)</small></li>
+                    <li>Fresh Pineapple Mango Tea - $6.49<br><small>Made with Jasmine Green Tea with special mango flavor and fresh pineapple. (NO BOBA INCLUDED)</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>Outside 100ºF</h2>
+                <ul>
+                    <li>Taro Potted Smoothie - $8.49<br><small>Slush made with taro powder and non-dairy creamer, come with boba, topped with crushed oreo.</small></li>
+                    <li>Summer Slush - $7.49<br><small>Mango and strawberry slush. Comes with white pearl.</small></li>
+                    <li>4Berry - $6.49<br><small>Fresh strawberries blended with jasmine green tea. (No boba included)</small></li>
+                    <li>Mango Pomelo - $9.49<br><small>Made with fresh mango and grapefruit, mango cube, white pearls at bottom, and cheese around the cup. Very good!!! (NO BOBA INCLUDED)</small></li>
+                    <li>Mango Slush - $6.95<br><small>Fresh mango slush with strawberry popping boba (no milk)</small></li>
+                    <li>Watermelon Slush - $6.49<br><small>Made with fresh watermelon (no milk, no boba included)</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>I'd Like Something New</h2>
+                <ul>
+                    <li>Royal Blueberry Peach Tea - $6.49<br><small>DELICIOUS blueberry tea with peach flavor, with one slice of fresh lemon (No boba included)</small></li>
+                    <li>My Ex - $6.75<br><small>Kumquat Lemon Tea with fresh grapefruit</small></li>
+                    <li>Big Bomb - $7.49<br><small>Strawberry honey lemon green tea with mango popping and strawberry popping boba</small></li>
+                    <li>Brown Sugar Oats - $6.95<br><small>Brown sugar oatmeal with lactate milk (NO boba included)</small></li>
+                    <li>Dragon Soda - $6.49<br><small>Yakult soda water with dragon fruit.</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>AKIHI Cup</h2>
+                <ul>
+                    <li>AKIHI Shaker Cup - $15.00<br><small>If you purchase at self-order, please show your order number to the cashier before you take the cup. Thank you</small></li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h2>Toppings</h2>
+                <ul>
+                   <li>Boba - $0.75</li>
+                    <li>Oreo - $0.75</li>
+                    <li>Mango Popping Boba - $0.75</li>
+                    <li>Lychee Jelly - $0.75</li>
+                    <li>Pudding - $0.75</li>
+                    <li>White Pearl - $0.75</li>
+                    <li>Vanilla Ice Cream - $2.00</li>
+                    <li>Sticky Rice - $1.50</li>
+                    <li>Herb Jelly - $0.75</li>
+                    <li>Salt Cheese - $1.25</li>
+                    <li>Strawberry Popping Boba - $0.75</li>
+                     <li>Grape Jelly - $0.85</li>
+                </ul>
+            </div>
+        </section>
+<!-- Contact Page -->
+        <section id="contact" class="content-section" style="display: none;">
+            <h1>Contact Us</h1>
+            <p>If you have any questions or feedback, please don't hesitate to reach out to us:</p>
+            <ul>
+                <li>Phone: +17322439898</li>
+                <li>Email: AKIHIfranchise@gmail.com</a></li>
+                <li>Instagram: akihibubbletea</li>
+                <li>Address: 403 Main St, Metuchen, NJ 08840</li>
+          <img src= "https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xjxyurxn3kv8ktujaucz"
+            </ul>
+        </section>
+    </main>
+        <!-- FAQ Page -->
+        <section id="faq" class="content-section" style="display: none;">
+            <h1>Frequently Asked Questions</h1>
+            <div class="faq-item">
+                <h2>What are your opening hours?</h2>
+                <p>We are open from 11am to 12am every day.</            </div>
+            <div class="faq-item">
+                <h2>Do you offer vegan food options?</h2>
+                <p>Yes, we have several vegan-friendly items on our menu. Our delicious Waffle Fries and Tater Tots are completely vegan! </p>
+            </div>
+            <div class="faq-item">
+                <h2>Can I customize my drink?</h2>
+                <p>Absolutely! You can add toppings and adjust the sweetness level of your drinks. Feel free to add as many toppings as you want!</p>
+            </div>
+        </section>
+        <main>
+          
+              <!-- Locations Page -->
+<section id="locations" class="content-section">
+    <h1>Our Locations</h1>
+    <div class="slideshow">
+        <!-- Slide #1 -->
+        <input type="radio" checked id="s1" name="slide" />
+        <label for="s1"></label>
+        <div class="slide">
+            <span>East Brunswick</span>
+            <img src="https://i.imgur.com/j85aX7P.jpeg" alt="East Brunswick Location">
+            <div class="text">603 NJ-18, East Brunswick, NJ 08816</div>
+        </div>
+
+        <!-- Slide #2 -->
+        <input type="radio" id="s2" name="slide" />
+        <label for="s2"></label>
+        <div class="slide">
+            <span>New Brunswick</span>
+            <img src="https://i.imgur.com/9pwXQCL.jpeg" alt="New Brunswick Location">
+            <div class="text">48 College Ave, New Brunswick, NJ 08901</div>
+        </div>
+
+        <!-- Slide #3 -->
+        <input type="radio" id="s3" name="slide" />
+        <label for="s3"></label>
+        <div class="slide">
+            <span>Metuchen</span>
+            <img src="https://i.imgur.com/MEtvv4U.jpeg" alt="Metuchen Location">
+            <div class="text">403 Main St, Metuchen, NJ 08840</div>
+        </div>
+
+        <!-- Slide #4 -->
+        <input type="radio" id="s4" name="slide" />
+        <label for="s4"></label>
+        <div class="slide">
+            <span>Highland Park</span>
+            <img src="https://i.imgur.com/iSj9chq.jpeg" alt="Highland Park Location">
+            <div class="text">248 Raritan Ave, Highland Park, NJ 08904</div>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Bottom -->
+    </main>
+          
+    <footer>
+        <p>&copy; 2024 AKIHI Bubble Tea. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.style.display = 'none';
+            });
+            document.getElementById(sectionId).style.display = 'block';
+        }
+    <script src="script.js"></script>
+</body>
+</html>
